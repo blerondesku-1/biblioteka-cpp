@@ -1,0 +1,10 @@
+build/
+.vs/
+.vscode/
+.idea/
+*.exe
+*.o
+*.obj
+
+# Të dhënat që krijon programi gjatë punës
+te_dhenat/
