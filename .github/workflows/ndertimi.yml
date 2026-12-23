@@ -1,0 +1,19 @@
+name: Ndertimi dhe testet
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  ndertimi:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Konfigurimi
+        run: cmake -S . -B build
+      - name: Kompilimi
+        run: cmake --build build
+      - name: Testet
+        run: ctest --test-dir build --output-on-failure
