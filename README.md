@@ -51,6 +51,7 @@ Deklarimet janë në `include/`, implementimi në `src/` dhe testet në `tests/`
 
 | Anëtari | GitHub | Moduli |
 |---|---|---|
+| Bleron Desku | @blerondesku-1 | Baza dhe katalogu |
 
 ## Si të kontribuosh
 
