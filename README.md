@@ -52,6 +52,9 @@ Deklarimet janë në `include/`, implementimi në `src/` dhe testet në `tests/`
 | Anëtari | GitHub | Moduli |
 |---|---|---|
 | Bleron Desku | @blerondesku-1 | Baza dhe katalogu |
+| Euron Millaku | @euronmillaku | Anëtarët |
+| Emanuel Nocaj | @emanuelnocaj | Huazimet dhe datat |
+| Altin Kastrati | @altinkastrati | Menuja dhe ruajtja |
 
 ## Si të kontribuosh
 
