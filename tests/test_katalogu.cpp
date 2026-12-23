@@ -17,6 +17,7 @@ int main() {
 
     KONTROLLO_GABIM(katalogu.shto("", "Autori", 2000, 1), std::invalid_argument);
     KONTROLLO_GABIM(katalogu.shto("Titulli", "Autori", 2000, 0), std::invalid_argument);
+    KONTROLLO_GABIM(katalogu.shto("Titulli", "Autori", 0, 1), std::invalid_argument);
 
     katalogu.merrKopje(id);
     KONTROLLO(katalogu.gjej(id)->teLira == 0);
